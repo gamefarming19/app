@@ -1,1 +1,400 @@
 
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası / Privacy Policy — Sudoku | Twin Node</title>
+  <meta name="description" content="Twin Node tarafından geliştirilen Sudoku (com.twinnode.sudoku) uygulamasının Türkçe ve İngilizce Gizlilik Politikası." />
+  <style>
+    :root {
+      --bg: #0b182b;
+      --bg-soft: #11243d;
+      --card: #ffffff;
+      --surface: #f4f8f6;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #1b8a6b;
+      --primary-dark: #0f5c47;
+      --accent-cyan: #00b8d9;
+      --accent-amber: #ff8a00;
+      --border: #e2e8f0;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(180deg, #f0f6f4 0%, #f8fafc 40%, #eef4f2 100%);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      background: linear-gradient(135deg, var(--bg) 0%, #10324a 55%, var(--primary-dark) 100%);
+      color: #fff;
+      padding: 48px 20px 56px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before, header::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    header::before {
+      width: 280px; height: 280px;
+      background: radial-gradient(circle, rgba(0, 229, 255, 0.18), transparent 70%);
+      top: -80px; left: -60px;
+    }
+    header::after {
+      width: 300px; height: 300px;
+      background: radial-gradient(circle, rgba(255, 138, 0, 0.18), transparent 70%);
+      bottom: -100px; right: -60px;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    header h1 {
+      font-size: clamp(1.85rem, 4vw, 2.6rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    header p {
+      color: #d6ebe5;
+      max-width: 680px;
+      margin: 0 auto 22px;
+      font-size: 1rem;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: #e2e8f0;
+      padding: 8px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .lang-toggle button.active {
+      background: #ffffff;
+      color: var(--bg);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+    main {
+      max-width: 900px;
+      margin: -28px auto 64px;
+      padding: 0 18px;
+      position: relative;
+      z-index: 2;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .meta-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+    }
+    .meta-card span {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .meta-card strong {
+      font-size: 0.95rem;
+      color: var(--text);
+      word-break: break-word;
+    }
+    .policy-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: clamp(22px, 4vw, 38px);
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+    .policy-section {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .policy-section:first-child { padding-top: 0; }
+    .policy-section:last-child { border-bottom: none; padding-bottom: 0; }
+    h2 {
+      font-size: 1.25rem;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    p + p { margin-top: 10px; }
+    ul {
+      margin: 10px 0 0 20px;
+    }
+    li { margin-bottom: 8px; }
+    a {
+      color: var(--primary-dark);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px dashed var(--primary);
+    }
+    a:hover { color: var(--primary); }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: var(--surface);
+      color: var(--primary-dark);
+      border: 1px solid #cce7df;
+    }
+    .contact-box {
+      background: linear-gradient(135deg, #edf7f4 0%, #f1f5f9 100%);
+      border: 1px solid #c6e6dc;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 20px 16px 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand-pill">Twin Node &bull; Official Privacy Policy</div>
+    <h1>Sudoku — Gizlilik Politikası</h1>
+    <p>Bu politika, Twin Node tarafından geliştirilen <strong>Sudoku</strong> (<code>com.twinnode.sudoku</code>) Android uygulamasında kişisel verilerin nasıl işlendiğini şeffaf biçimde açıklar.</p>
+    <div class="lang-toggle" role="tablist" aria-label="Language switcher">
+      <button id="btn-tr" class="active" onclick="setLang('tr')" role="tab" aria-selected="true">Türkçe</button>
+      <button id="btn-en" onclick="setLang('en')" role="tab" aria-selected="false">English</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="meta-grid" aria-label="Application details">
+      <div class="meta-card">
+        <span>Uygulama / App</span>
+        <strong>Sudoku</strong>
+      </div>
+      <div class="meta-card">
+        <span>Paket / Package ID</span>
+        <strong>com.twinnode.sudoku</strong>
+      </div>
+      <div class="meta-card">
+        <span>Geliştirici / Studio</span>
+        <strong>Twin Node</strong>
+      </div>
+      <div class="meta-card">
+        <span>İletişim / Contact</span>
+        <strong><a href="mailto:gamedriver20@gmail.com">gamedriver20@gmail.com</a></strong>
+      </div>
+      <div class="meta-card">
+        <span>Son Güncelleme / Updated</span>
+        <strong>19 Aralık 2026</strong>
+      </div>
+    </section>
+
+    <!-- TURKISH -->
+    <article id="content-tr" class="policy-card">
+      <div class="policy-section">
+        <h2>1. Genel Bilgilendirme</h2>
+        <p><strong>Twin Node</strong> olarak kullanıcı gizliliğine önem veriyoruz. <strong>Sudoku</strong> (<code>com.twinnode.sudoku</code>) uygulamasını kullanırken hangi verilerin cihazınızda tutulduğunu, hangilerinin üçüncü taraf hizmet sağlayıcılarla paylaşıldığını ve verilerinizi nasıl silebileceğinizi aşağıda bulabilirsiniz.</p>
+        <div class="badge-row">
+          <span class="badge">En Az Ayrıcalık İlkesi</span>
+          <span class="badge">Şifreli Veri Aktarımı (HTTPS/TLS)</span>
+          <span class="badge">İsteğe Bağlı Bulut Kaydı</span>
+        </div>
+      </div>
+
+      <div class="policy-section">
+        <h2>2. İşlenen Veriler ve Kaynakları</h2>
+        <ul>
+          <li><strong>Cihaz İçi Oyun Verileri:</strong> Çözüm geçmişi, istatistikler, tamamlanan bölümler, dil tercihi, tema ayarları ve yarım kalan bulmaca taslakları yalnızca cihazınızda (Room veritabanı ve DataStore) saklanır.</li>
+          <li><strong>Google ile Giriş &amp; Bulut Senkronizasyonu (İsteğe Bağlı):</strong> Kullanıcı Google hesabıyla giriş yapmayı seçerse <em>Firebase Authentication</em> üzerinden kullanıcı kimliği (UID), görünen ad ve e-posta adresi doğrulanır. İlerleme verileri (yıldızlar, XP, günlük seri, açılan bölümler, turnuva puanları ve seçili avatar) <em>Google Cloud Firestore</em> üzerinde saklanır. Liderlik tablosunda yalnızca görünen adınız, avatarınız ve skorlarınız görünür.</li>
+          <li><strong>Reklamlar ve Rıza Yönetimi (Google AdMob &amp; UMP):</strong> Ücretsiz sürümde reklam sunmak ve geçerli bölgelerde (AEA/İngiltere) gizlilik rızasını yönetmek için Google Mobile Ads SDK ve Google User Messaging Platform (UMP) kullanılır. Bu SDK'lar <strong>Reklam Kimliği (Advertising ID)</strong>, yaklaşık IP/bölge bilgisi, cihaz modeli ve temel reklam etkileşim/teşhis verilerini işleyebilir.</li>
+          <li><strong>Uygulama İçi Satın Alımlar (Google Play Billing):</strong> Uygulama içinde isteğe bağlı reklam kaldırma/Premium seçeneği sunulduğunda ödeme işlemleri tamamen Google Play tarafından yürütülür. Kredi kartı veya finansal bilgileriniz Twin Node tarafından görülmez ve saklanmaz.</li>
+          <li><strong>Bildirim İzni (İsteğe Bağlı):</strong> Android 13 ve üzeri cihazlarda günlük meydan okuma hatırlatıcısı açıldığında bildirim izni (<code>POST_NOTIFICATIONS</code>) istenir. Bu izin tamamen yerel zamanlanmış hatırlatıcılar içindir.</li>
+        </ul>
+      </div>
+
+      <div class="policy-section">
+        <h2>3. Verilerin Kullanım Amaçları</h2>
+        <ul>
+          <li>Klasik Sudoku ve Kendoku oyun deneyimini ve yerel istatistikleri sunmak</li>
+          <li>İsteğe bağlı olarak ilerlemenizi cihazlar arasında senkronize etmek ve haftalık turnuva liderlik tablosunu çalıştırmak</li>
+          <li>Reklam gösterimini, frekans sınırlandırmasını ve yasal rıza (GDPR/UMP) tercihlerini yönetmek</li>
+          <li>Uygulama kararlılığını korumak ve kötüye kullanımı/sahte skorları engellemek</li>
+        </ul>
+      </div>
+
+      <div class="policy-section">
+        <h2>4. Üçüncü Taraf Hizmet Sağlayıcıları</h2>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services &amp; Gizlilik Politikası</a></li>
+          <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob &amp; Kullanıcı Rıza Politikası</a></li>
+          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase (Authentication &amp; Cloud Firestore) Gizlilik Bilgileri</a></li>
+        </ul>
+      </div>
+
+      <div class="policy-section">
+        <h2>5. Çocukların Gizliliği</h2>
+        <p>Uygulama genel bulmaca kitlesine (13+ yaş) yöneliktir ve bilerek 13 yaş altındaki çocuklardan kişisel veri toplamaz. Çocuğunuzun yanlışlıkla kişisel bilgi paylaştığını düşünüyorsanız lütfen aşağıdaki e-posta adresinden bizimle iletişime geçin; ilgili veriler derhal silinecektir.</p>
+      </div>
+
+      <div class="policy-section">
+        <h2>6. Veri Saklama, Güvenlik ve Silme Haklarınız</h2>
+        <p>Tüm ağ iletişimleri HTTPS/TLS üzerinden şifrelenir. Firestore veritabanı kullanıcı bazlı güvenlik kurallarıyla (<code>request.auth.uid</code>) korunur; hiçbir kullanıcı başka bir kullanıcının özel kayıtlarını okuyamaz veya değiştiremez.</p>
+        <ul>
+          <li><strong>Cihaz İçi Verileri Silme:</strong> Android cihaz ayarlarından uygulama verilerini temizleyerek veya uygulamayı kaldırarak yerel verilerinizi anında silebilirsiniz.</li>
+          <li><strong>Bulut Hesabı ve Liderlik Verilerini Silme:</strong> Hesabınızın ve bulut kayıtlarınızın kalıcı olarak silinmesini talep etmek için <a href="mailto:gamedriver20@gmail.com">gamedriver20@gmail.com</a> adresine <em>"Sudoku Veri Silme Talebi"</em> konusuyla e-posta gönderebilirsiniz. Talebiniz en geç 30 gün içinde işleme alınır.</li>
+        </ul>
+      </div>
+
+      <div class="policy-section">
+        <h2>7. Politika Güncellemeleri ve İletişim</h2>
+        <p>Bu gizlilik politikası gerektiğinde güncellenebilir. Önemli değişiklikler bu sayfada yeni güncelleme tarihiyle birlikte yayımlanır.</p>
+        <div class="contact-box">
+          <strong>Geliştirici / Veri Sorumlusu:</strong> Twin Node<br />
+          <strong>E-posta:</strong> <a href="mailto:gamedriver20@gmail.com">gamedriver20@gmail.com</a><br />
+          <strong>Uygulama Kimliği:</strong> <code>com.twinnode.sudoku</code>
+        </div>
+      </div>
+    </article>
+
+    <!-- ENGLISH -->
+    <article id="content-en" class="policy-card hidden">
+      <div class="policy-section">
+        <h2>1. Overview</h2>
+        <p><strong>Twin Node</strong> respects your privacy. This Privacy Policy explains how <strong>Sudoku</strong> (<code>com.twinnode.sudoku</code>) stores, processes, and protects data when you use the Android app.</p>
+        <div class="badge-row">
+          <span class="badge">Data Minimization</span>
+          <span class="badge">Encrypted in Transit (HTTPS/TLS)</span>
+          <span class="badge">Optional Cloud Sync</span>
+        </div>
+      </div>
+
+      <div class="policy-section">
+        <h2>2. Data Processed</h2>
+        <ul>
+          <li><strong>On-Device Game Data:</strong> Solve analytics, completed stages, language, themes, and puzzle drafts are stored locally on your device via Room and DataStore.</li>
+          <li><strong>Google Sign-In &amp; Cloud Sync (Optional):</strong> If you choose to sign in with Google, <em>Firebase Authentication</em> verifies your user ID (UID), display name, and email address. Progress (stars, XP, daily streaks, unlocked stages, tournament points, and selected avatar) is synced to <em>Google Cloud Firestore</em>. Only your display name, avatar, and scores appear on the public leaderboard.</li>
+          <li><strong>Advertising &amp; Consent (Google AdMob &amp; UMP):</strong> To serve ads in the free version and manage privacy consent in applicable regions (EEA/UK), the app uses Google Mobile Ads SDK and Google User Messaging Platform (UMP). These SDKs may process <strong>Advertising ID</strong>, approximate IP-based region, device diagnostics, and ad interaction events.</li>
+          <li><strong>In-App Purchases (Google Play Billing):</strong> When optional ad-free/Premium purchases are offered, billing is processed entirely by Google Play. Twin Node never accesses or stores payment card information.</li>
+          <li><strong>Notifications (Optional):</strong> On Android 13+, <code>POST_NOTIFICATIONS</code> is requested only when you opt in to local daily streak reminders.</li>
+        </ul>
+      </div>
+
+      <div class="policy-section">
+        <h2>3. How Data Is Used</h2>
+        <ul>
+          <li>Deliver Sudoku and Kendoku gameplay and on-device statistics</li>
+          <li>Sync progress across devices and run weekly tournament leaderboards (when signed in)</li>
+          <li>Serve ads, apply frequency caps, and honor GDPR/UMP consent choices</li>
+          <li>Maintain stability and prevent abuse or unauthorized score manipulation</li>
+        </ul>
+      </div>
+
+      <div class="policy-section">
+        <h2>4. Third-Party Services</h2>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services Privacy Policy</a></li>
+          <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Privacy &amp; Consent Information</a></li>
+          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a></li>
+        </ul>
+      </div>
+
+      <div class="policy-section">
+        <h2>5. Children's Privacy</h2>
+        <p>The app is intended for a general puzzle audience (13+) and does not knowingly collect personal information from children under 13. If you believe a child has submitted personal data, please contact us so we can delete it promptly.</p>
+      </div>
+
+      <div class="policy-section">
+        <h2>6. Security, Retention &amp; Data Deletion</h2>
+        <p>All network traffic is encrypted via HTTPS/TLS. Firestore records are strictly protected by per-user security rules (<code>request.auth.uid</code>).</p>
+        <ul>
+          <li><strong>Local Data:</strong> Clear app storage in Android Settings or uninstall the app to remove all local records immediately.</li>
+          <li><strong>Cloud Account Deletion:</strong> Email <a href="mailto:gamedriver20@gmail.com">gamedriver20@gmail.com</a> with subject <em>"Sudoku Data Deletion Request"</em> to permanently erase your cloud profile and leaderboard entry. Requests are completed within 30 days.</li>
+        </ul>
+      </div>
+
+      <div class="policy-section">
+        <h2>7. Updates &amp; Contact</h2>
+        <p>We may update this policy from time to time and revise the "Updated" date above when changes are posted.</p>
+        <div class="contact-box">
+          <strong>Developer / Data Controller:</strong> Twin Node<br />
+          <strong>Email:</strong> <a href="mailto:gamedriver20@gmail.com">gamedriver20@gmail.com</a><br />
+          <strong>Application ID:</strong> <code>com.twinnode.sudoku</code>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Twin Node. All rights reserved. &bull; Sudoku (<code>com.twinnode.sudoku</code>)
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      const tr = document.getElementById('content-tr');
+      const en = document.getElementById('content-en');
+      const btnTr = document.getElementById('btn-tr');
+      const btnEn = document.getElementById('btn-en');
+      if (lang === 'en') {
+        tr.classList.add('hidden');
+        en.classList.remove('hidden');
+        btnEn.classList.add('active'); btnEn.setAttribute('aria-selected', 'true');
+        btnTr.classList.remove('active'); btnTr.setAttribute('aria-selected', 'false');
+        document.documentElement.lang = 'en';
+      } else {
+        en.classList.add('hidden');
+        tr.classList.remove('hidden');
+        btnTr.classList.add('active'); btnTr.setAttribute('aria-selected', 'true');
+        btnEn.classList.remove('active'); btnEn.setAttribute('aria-selected', 'false');
+        document.documentElement.lang = 'tr';
+      }
+    }
+  </script>
+</body>
+</html>
