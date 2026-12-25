@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>Uygulama Politikaları</title>
+<style>
+*{box-sizing:border-box}
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#101827;
+    color:#f1f5f9;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+}
+.container{width:100%;max-width:850px}
+header{text-align:center;margin-bottom:40px}
+.logo{font-size:42px;margin-bottom:12px}
+h1{font-size:30px;margin:0 0 12px}
+header p{color:#94a3b8;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{
+    background:#1e293b;
+    border:1px solid #334155;
+    border-radius:15px;
+    padding:24px;
+    transition:.2s;
+}
+.card:hover{transform:translateY(-4px);border-color:#38bdf8}
+.card h2{font-size:19px;margin:0 0 12px}
+.card p{color:#94a3b8;font-size:14px;line-height:1.5}
+a{
+    display:inline-block;
+    margin-top:12px;
+    color:#38bdf8;
+    text-decoration:none;
+    font-weight:bold;
+}
+a:hover{color:#7dd3fc}
+footer{text-align:center;color:#64748b;font-size:13px;margin-top:40px}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="logo">📱</div>
+<h1>Uygulama Politikaları</h1>
+<p>Uygulamalarımıza ait gizlilik politikaları ve kullanım koşulları.</p>
+</header>
+
+<div class="grid">
+
+<div class="card">
+<h2>🎮 Mangala</h2>
+<p>Mangala mobil uygulamasının gizlilik politikası.</p>
+<a href="mangala/privacy-policy.html">Gizlilik Politikası →</a>
+</div>
+
+<div class="card">
+<h2>🏹 Hunting Game</h2>
+<p>Avcılık oyunu uygulamasının gizlilik politikası.</p>
+<a href="hunting-game/privacy-policy.html">Gizlilik Politikası →</a>
+</div>
+
+<div class="card">
+<h2>🚜 Farming Game</h2>
+<p>Çiftçilik oyunu uygulamasının gizlilik politikası.</p>
+<a href="farming-game/privacy-policy.html">Gizlilik Politikası →</a>
+</div>
+
+<div class="card">
+<h2>🏆 Tournament</h2>
+<p>Turnuva ve organizasyon yönetimi uygulamasının gizlilik politikası.</p>
+<a href="tournament/privacy-policy.html">Gizlilik Politikası →</a>
+</div>
+
+</div>
+
+<footer>
+© <span id="year"></span> · Tüm hakları saklıdır.
+</footer>
+</div>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
