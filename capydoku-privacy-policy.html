@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CapyDoku Gizlilik Politikası / Privacy Policy — Twin Node</title>
+  <meta name="description" content="Twin Node tarafından geliştirilen CapyDoku mobil bulmaca oyununun resmi gizlilik politikası." />
+  <style>
+    :root {
+      --bg: #faf5ea;
+      --card: #fffdf8;
+      --ink: #3c2415;
+      --muted: #6f523d;
+      --accent: #e07b29;
+      --accent-soft: #fff1dc;
+      --border: #e8d8be;
+      --badge: #248a46;
+      --badge-bg: #e4f6e9;
+      --shadow: 0 10px 30px rgba(60, 36, 21, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(circle at 10% 8%, #fff0c9 0%, transparent 42%),
+        radial-gradient(circle at 90% 12%, #e6f2ff 0%, transparent 40%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
+    header {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 26px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .studio-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      width: fit-content;
+      background: var(--accent-soft);
+      color: #a94f0c;
+      border: 1px solid #f5cfa0;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 6px 0 0;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .meta {
+      margin: 4px 0 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: #f3e8d4;
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 14px;
+      padding: 8px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .lang-switch button.active {
+      background: #ffffff;
+      color: var(--ink);
+      box-shadow: 0 2px 8px rgba(60, 36, 21, 0.12);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .summary-pill {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 14px 16px;
+      box-shadow: 0 4px 14px rgba(60, 36, 21, 0.04);
+    }
+
+    .summary-pill .label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .summary-pill .value {
+      margin-top: 3px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .summary-pill.ok .value { color: var(--badge); }
+
+    section.card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      padding: 24px 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 18px;
+      border-radius: 4px;
+      background: var(--accent);
+    }
+
+    p { margin: 8px 0; color: var(--muted); }
+    ul { margin: 8px 0 8px 18px; padding: 0; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    strong { color: var(--ink); }
+
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    a {
+      color: #c25e12;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    .contact-box {
+      background: var(--accent-soft);
+      border: 1.5px solid #f4cf9d;
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+
+    .lang-pane { display: none; }
+    .lang-pane.active { display: block; }
+
+    @media (max-width: 600px) {
+      header, section.card { padding: 20px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <span class="studio-tag">Twin Node • Game Studio</span>
+        <h1 id="pageTitle">CapyDoku Gizlilik Politikası</h1>
+        <p class="meta" id="pageMeta">Uygulama: <strong>CapyDoku</strong> (<code>com.twinnode.capydoku</code>) • Son güncelleme: <strong>24 Aralık 2026</strong></p>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language switcher">
+        <button id="btnTr" class="active" type="button" onclick="setLang('tr')">TR</button>
+        <button id="btnEn" type="button" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <!-- TURKISH -->
+    <div id="paneTr" class="lang-pane active" lang="tr">
+      <div class="summary-grid">
+        <div class="summary-pill ok">
+          <div class="label">Hesap &amp; Giriş</div>
+          <div class="value">Gerekmez</div>
+        </div>
+        <div class="summary-pill ok">
+          <div class="label">Bulut Veritabanı / Firebase</div>
+          <div class="value">Kullanılmaz</div>
+        </div>
+        <div class="summary-pill">
+          <div class="label">Reklam Sağlayıcı</div>
+          <div class="value">Google AdMob</div>
+        </div>
+        <div class="summary-pill">
+          <div class="label">Oyun Verileri</div>
+          <div class="value">Yalnızca Cihazda</div>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2>1. Genel Bilgilendirme</h2>
+        <p>Bu gizlilik politikası, <strong>Twin Node</strong> tarafından geliştirilen ve Google Play üzerinden ücretsiz (reklam destekli) olarak sunulan <strong>CapyDoku</strong> (<code>com.twinnode.capydoku</code>) mobil oyunu için hazırlanmıştır. Kullanıcılarımızın gizliliğine önem veriyoruz; oyunumuz herhangi bir hesap oluşturma, oturum açma veya kişisel kimlik bilgisi girişi gerektirmez.</p>
+      </section>
+
+      <section class="card">
+        <h2>2. Cihazda Saklanan Oyun Verileri</h2>
+        <p>Twin Node, oyun ilerlemenizi kendi sunucularına veya herhangi bir bulut veritabanına <strong>göndermez</strong>. Aşağıdaki veriler yalnızca kendi cihazınızın yerel depolama alanında (Android DataStore) tutulur:</p>
+        <ul>
+          <li>Bölüm ilerlemesi, yıldız sayıları, Brain Points (BP) puanı ve yarım kalan bulmaca durumu.</li>
+          <li>Ses, müzik, titreşim ve dil tercihleri.</li>
+          <li>İsteğe bağlı olarak seçtiğiniz kapibara avatarı ve belirlediğiniz takma ad.</li>
+          <li>Katıldığınız 48 saatlik şehir turnuvalarının yerel geçmişi ve kazandığınız kartpostal kayıtları.</li>
+        </ul>
+        <p>Uygulamayı sildiğinizde veya uygulama verilerini temizlediğinizde bu yerel kayıtların tamamı cihazınızdan kalıcı olarak kaldırılır.</p>
+      </section>
+
+      <section class="card">
+        <h2>3. Şehir Kartpostalları &amp; Galeri Kaydı</h2>
+        <p>Turnuvada ilk 3’e girerek kazandığınız hatıra şehir kartpostalları, Android 10 ve üzeri cihazlarda <strong>depolama izni istemeden</strong> (Android MediaStore API) cihazınızın <code>Pictures/CapyDoku</code> klasörüne kaydedilir. Oyun fotoğraflarınıza, videolarınıza veya diğer dosyalarınıza erişmez.</p>
+      </section>
+
+      <section class="card">
+        <h2>4. Üçüncü Taraf Hizmetler ve Reklamlar (Google AdMob)</h2>
+        <p>CapyDoku’nun ücretsiz sunulabilmesi için <strong>Google Mobile Ads (AdMob)</strong> reklam SDK’sı kullanılmaktadır. Google AdMob, reklam göstermek, sıklığı sınırlamak, dolandırıcılığı önlemek ve performansı ölçmek amacıyla aşağıdaki verileri otomatik olarak işleyebilir:</p>
+        <ul>
+          <li>Cihaz bilgileri (model, işletim sistemi sürümü, dil) ve yaklaşık konum bilgisi (IP adresi üzerinden).</li>
+          <li>Android Reklam Kimliği (Advertising ID) ve uygulama etkileşim / reklam gösterim verileri.</li>
+          <li>Reklam SDK’sına ilişkin tanılama ve hata bilgileri.</li>
+        </ul>
+        <p>Oyun içinde kullanıcı deneyimini korumak için ilk 5 bölümde reklam gösterilmez ve geçiş reklamları arasında en az 150 saniye beklenir. Ödüllü reklamlar yalnızca kullanıcı isteğiyle oynatılır.</p>
+        <p>Google’ın verileri nasıl kullandığı hakkında ayrıntılı bilgi: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> • <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Reklam Teknolojileri</a>.</p>
+      </section>
+
+      <section class="card">
+        <h2>5. Kullanılmayan İzinler ve Özellikler</h2>
+        <p>CapyDoku <strong>Firebase</strong>, harici analitik servisi, uygulama içi satın alma (IAP), konum (GPS), kamera, mikrofon veya rehber erişimi <strong>kullanmaz</strong>. Uygulama yalnızca <code>INTERNET</code> ve <code>ACCESS_NETWORK_STATE</code> normal izinlerini kullanır.</p>
+      </section>
+
+      <section class="card">
+        <h2>6. Çocukların Gizliliği</h2>
+        <p>Twin Node, 13 yaş altındaki çocuklardan bilerek kişisel olarak tanımlanabilir bilgi toplamaz. Bir ebeveyn veya vasi olarak çocuğunuzun bizimle kişisel veri paylaştığını düşünüyorsanız lütfen aşağıdaki e-posta adresinden bize ulaşın.</p>
+      </section>
+
+      <section class="card">
+        <h2>7. Veri Kontrolleri ve Haklarınız</h2>
+        <ul>
+          <li><strong>Reklam Kimliğini Sıfırlama / Kısıtlama:</strong> Android cihazınızda <em>Ayarlar → Google → Reklamlar</em> menüsünden reklam kişiselleştirmeyi sınırlayabilir veya reklam kimliğinizi sıfırlayabilirsiniz.</li>
+          <li><strong>Yerel Verileri Silme:</strong> Uygulamanın verilerini temizleyerek veya uygulamayı kaldırarak tüm yerel kayıtları anında silebilirsiniz.</li>
+          <li><strong>GDPR / KVKK Talepleri:</strong> Kişisel verilerinizle ilgili her türlü soru veya talep için bizimle doğrudan iletişime geçebilirsiniz.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>8. Değişiklikler ve İletişim</h2>
+        <p>Bu gizlilik politikası gerektiğinde güncellenebilir; güncel sürüm her zaman bu sayfada yayınlanır.</p>
+        <div class="contact-box">
+          <strong>Geliştirici / Stüdyo:</strong> Twin Node<br />
+          <strong>Uygulama:</strong> CapyDoku (<code>com.twinnode.capydoku</code>)<br />
+          <strong>İletişim E-postası:</strong> <a href="mailto:gamedriver20@gmail.com">gamedriver20@gmail.com</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="paneEn" class="lang-pane" lang="en">
+      <div class="summary-grid">
+        <div class="summary-pill ok">
+          <div class="label">Account &amp; Sign-In</div>
+          <div class="value">Not Required</div>
+        </div>
+        <div class="summary-pill ok">
+          <div class="label">Cloud DB / Firebase</div>
+          <div class="value">Not Used</div>
+        </div>
+        <div class="summary-pill">
+          <div class="label">Advertising SDK</div>
+          <div class="value">Google AdMob</div>
+        </div>
+        <div class="summary-pill">
+          <div class="label">Game Progress</div>
+          <div class="value">On-Device Only</div>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2>1. Overview</h2>
+        <p>This Privacy Policy describes how <strong>Twin Node</strong> handles information in the free, ad-supported mobile puzzle game <strong>CapyDoku</strong> (<code>com.twinnode.capydoku</code>). We respect your privacy: CapyDoku does not require registration, accounts, or login credentials.</p>
+      </section>
+
+      <section class="card">
+        <h2>2. Local On-Device Game Data</h2>
+        <p>Twin Node does <strong>not</strong> upload your game progress to our servers or any cloud database. The following data stays strictly on your device in Android DataStore:</p>
+        <ul>
+          <li>Completed levels, stars, Brain Points (BP), and saved in-progress puzzle state.</li>
+          <li>Sound, music, vibration, and language preferences.</li>
+          <li>Your optional chosen capybara avatar and nickname.</li>
+          <li>Local history of joined 48-hour city tournaments and earned postcard records.</li>
+        </ul>
+        <p>Clearing app data or uninstalling CapyDoku permanently deletes these local records from your device.</p>
+      </section>
+
+      <section class="card">
+        <h2>3. City Postcards &amp; Gallery Saving</h2>
+        <p>Souvenir city postcards earned by finishing in the Top 3 of a tournament are saved to <code>Pictures/CapyDoku</code> via Android’s zero-permission <strong>MediaStore API</strong> (Android 10+). CapyDoku never requests broad access to your existing photos, videos, or files.</p>
+      </section>
+
+      <section class="card">
+        <h2>4. Third-Party Services &amp; Advertising (Google AdMob)</h2>
+        <p>To keep CapyDoku free, the app integrates <strong>Google Mobile Ads (AdMob)</strong>. Depending on your region and device settings, Google AdMob may automatically process:</p>
+        <ul>
+          <li>Device details (model, OS version, language) and approximate location inferred from IP address.</li>
+          <li>Android Advertising ID and ad interaction / impression data.</li>
+          <li>Ad SDK diagnostic and performance metrics.</li>
+        </ul>
+        <p>To protect gameplay comfort, the first 5 levels are ad-free, transition interstitials respect a minimum 150-second cooldown, and rewarded ads play only when explicitly chosen by the player.</p>
+        <p>Learn more at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Technologies</a>.</p>
+      </section>
+
+      <section class="card">
+        <h2>5. Permissions &amp; Excluded Services</h2>
+        <p>CapyDoku does <strong>not</strong> use <strong>Firebase</strong>, third-party analytics, in-app purchases, GPS location, camera, microphone, or contacts. It declares only normal install-time permissions: <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>.</p>
+      </section>
+
+      <section class="card">
+        <h2>6. Children’s Privacy</h2>
+        <p>Twin Node does not knowingly collect personally identifiable information from children under 13. If you believe a child has provided personal information, please contact us so we can address it promptly.</p>
+      </section>
+
+      <section class="card">
+        <h2>7. Your Privacy Choices</h2>
+        <ul>
+          <li><strong>Ad Controls:</strong> You can reset or restrict your Advertising ID under Android <em>Settings → Google → Ads</em>.</li>
+          <li><strong>Delete Local Data:</strong> Clear app storage or uninstall CapyDoku to remove all local progress immediately.</li>
+          <li><strong>Requests:</strong> For GDPR or privacy inquiries, contact us directly via email below.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>8. Updates &amp; Contact</h2>
+        <p>We may update this policy from time to time. Any revisions will be posted on this page with an updated effective date.</p>
+        <div class="contact-box">
+          <strong>Developer / Studio:</strong> Twin Node<br />
+          <strong>App:</strong> CapyDoku (<code>com.twinnode.capydoku</code>)<br />
+          <strong>Contact Email:</strong> <a href="mailto:gamedriver20@gmail.com">gamedriver20@gmail.com</a>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      © 2026 <strong>Twin Node</strong> • CapyDoku • <a href="mailto:gamedriver20@gmail.com">gamedriver20@gmail.com</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isTr = lang === 'tr';
+      document.getElementById('paneTr').classList.toggle('active', isTr);
+      document.getElementById('paneEn').classList.toggle('active', !isTr);
+      document.getElementById('btnTr').classList.toggle('active', isTr);
+      document.getElementById('btnEn').classList.toggle('active', !isTr);
+      document.documentElement.lang = isTr ? 'tr' : 'en';
+      document.getElementById('pageTitle').textContent = isTr
+        ? 'CapyDoku Gizlilik Politikası'
+        : 'CapyDoku Privacy Policy';
+      document.getElementById('pageMeta').innerHTML = isTr
+        ? 'Uygulama: <strong>CapyDoku</strong> (<code>com.twinnode.capydoku</code>) • Son güncelleme: <strong>24 Aralık 2026</strong>'
+        : 'App: <strong>CapyDoku</strong> (<code>com.twinnode.capydoku</code>) • Last updated: <strong>December 24, 2026</strong>';
+    }
+  </script>
+</body>
+</html>
